@@ -1,0 +1,9 @@
+title: Microsoft Intune Learning Tree
+description: Organized documentation and notes by Sara Mekawy
+theme: just-the-docs
+
+url: https://sara-mekawy.github.io/intune-learning-tree
+color_scheme: light
+
+# Navigation structure
+nav_order: 1
